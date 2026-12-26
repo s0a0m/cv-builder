@@ -4,3 +4,5 @@ cv-data-v1.json
 
 
 .env*
+
+*.swp
