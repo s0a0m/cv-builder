@@ -1,0 +1,57 @@
+{
+  "basics": {
+    "name": "Alex Rivera",
+    "headline": "Software Engineer | Backend, Systems & Data",
+    "location": "Remote",
+    "email": "alex.rivera@example.com",
+    "phone": "+1 (555) 000-0000",
+    "github": "https://github.com/username",
+    "linkedin": "https://www.linkedin.com/in/username/",
+    "summary": "Computer Science student and Software Engineer focused on backend development, Linux systems, and automation pipelines. Experienced with Python, TypeScript, SQL, and Docker."
+  },
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["Python", "TypeScript", "SQL", "Bash"]
+    },
+    {
+      "category": "Backend & Infrastructure",
+      "items": ["FastAPI", "Node.js", "PostgreSQL", "Linux", "Docker", "Git"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend & Systems Developer",
+      "organization": "Example Tech",
+      "period": "2025 – Present",
+      "highlights": [
+        "Built and maintained REST APIs and automated data pipelines in Python and PostgreSQL.",
+        "Containerized local and production services with Docker and improved query performance."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Minimalist CV Builder",
+      "tech": "JavaScript, HTML5, CSS3, JSON",
+      "url": "https://github.com/username/cv-builder",
+      "description": "Data-driven static web application that renders a clean, ATS-friendly resume from a local JSON file with one-page A4 PDF export."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. in Computer Science",
+      "institution": "Example University",
+      "period": "In Progress"
+    }
+  ],
+  "additional": {
+    "certifications": [
+      "Linux Systems Administration Workshop (2026)"
+    ],
+    "languages": [
+      "Spanish (Native)",
+      "English (Professional Working Proficiency)"
+    ]
+  }
+}
